@@ -1,0 +1,84 @@
+* { box-sizing: border-box }
+body {
+  margin: auto;
+  --margin: 1.25vw;
+  padding: 0 var(--margin);
+  max-width: 1920px;
+  color: #111;
+  font: 13px/1.25 "Helvetica Neue", Helvetica, Arial, "PingFang SC", sans-serif;
+  --rule: 1px solid #888;
+  --key: 22%;
+  --cell: 4px;
+}
+h1,h2,p { margin: 0 }
+a { color: inherit; text-underline-offset: 2px }
+a:hover, .venue { color: #c62416 }
+p:lang(en) { font: 1.08em/1.12 "Times New Roman", serif }
+header {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  align-items: center;
+  gap: 2vw;
+  padding: 12px 0;
+}
+h1 { font-size: min(3.85vw,64px); line-height: 1; letter-spacing: -.065em }
+h1 span { font-size: .84em }
+main {
+  display: grid;
+  grid-template-columns: repeat(4,minmax(0,1fr));
+  align-items: start;
+  padding: 1px 0 0 1px;
+}
+/* Adjacent rooms share a single rule, even when their lists differ in length. */
+article { border: var(--rule); margin: -1px 0 0 -1px }
+h2 {
+  display: grid;
+  grid-template-columns: max(var(--key), 4.8em) 1fr;
+  font-size: clamp(15px,1.2vw,20px);
+  letter-spacing: -.035em;
+  border-bottom: var(--rule);
+}
+h2 span { border-right: var(--rule); padding: var(--cell); white-space: nowrap }
+time {
+  padding: var(--cell);
+  align-self: center;
+  text-align: right;
+  font-size: .9em;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+.poster {
+  display: block;
+  width: auto;
+  height: clamp(168px, 15vw - 8px, 232px);
+  margin: 4px auto;
+  border: var(--rule);
+}
+.venue { border-top: var(--rule); padding: var(--cell); font-weight: bold; font-size: 1.08em }
+table { width: 100%; table-layout: fixed; border-spacing: 0; text-align: left }
+th,td { text-align: left; padding: var(--cell); vertical-align: top; border-top: var(--rule); overflow-wrap: anywhere }
+th { width: var(--key); border-right: var(--rule) }
+td p:lang(en) { margin-top: 2px; color: #333 }
+footer {
+  margin: 18px calc(-1 * var(--margin)) 0;
+  padding: 12px 18px 10px;
+  color: #ff160e;
+  background: linear-gradient(currentColor 4px, transparent 4px 6px, currentColor 6px 7px, transparent 7px);
+  font: italic 700 13px/1.2 Montserrat, "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+footer a { text-decoration: none }
+@media(min-width:1600px) { body { font-size: 14px } }
+@media(max-width:1150px) {
+  main { grid-template-columns: repeat(2,minmax(0,1fr)) }
+  header { grid-template-columns: 1fr 1fr; gap: 6px 16px }
+  h1 { grid-column: 1/-1; font-size: 36px }
+  h2 { font-size: 17px }
+}
+@media(max-width:620px) {
+  body { --margin: 8px; font-size: 14px }
+  header { display: block; font-size: 13px }
+  h1 { margin-bottom: 6px; font-size: 32px }
+  header p + p { margin-top: 3px }
+  main { grid-template-columns: minmax(0,1fr) }
+}
+@media (max-width: 330px), (min-width: 1151px) and (max-width: 1270px) { body { --key: 24% } }
