@@ -5,11 +5,11 @@
 | Speaker | 中文 | English |
 | --- | --- | --- |
 | shengli | playhtml 巧合之网 | playhtml — A Web of Coincidences |
-| viola | 搞数据赚大钱（合法版） | Making big money with data (legally) |
+| viola | [搞数据赚大钱（合法版）](https://qzone2000.com/) | Making big money with data (legally) |
 | Changbai | [简易制书和拯救安娜（Anna’s Archive）](https://app.milanote.com/1XHHFK1oDzmLb9?p=dynELByFg3V) | Simple bookbinding and saving Anna’s Archive |
 | Malachi | [stoopit.nyc](https://stoopit.nyc/) | Stoopit NYC |
 | 越敏 | 10 周内做了 100 个电子游戏 | Making 100 video games in 10 weeks |
-| Sasa | FPS AudioVisual 和关于阿富汗女性的游戏 | FPS AudioVisual and a game about Afghan women |
+| Sasa | FPS AudioVisual 和[关于阿富汗女性的游戏](https://game.virtualoverapp.com/game/1015910) | FPS AudioVisual and a game about Afghan women |
 | Fernando | 你玩你的游戏，我改你游戏代码 | You play your game, I edit its code |
 | 天琦 | 劳动彩票 | Labor Lottery |
 | pengan | [光盘里的电脑博物馆](https://zhuanlan.zhihu.com/p/1943108043555444257?share_code=146i6inJPsv53&utm_psn=2120574231155155252) | A computer museum on CD-ROM |
