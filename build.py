@@ -44,7 +44,9 @@ def room(number):
     return f"""
 <article id="room-{number}">
   <h2 id="title-{number}"><span>Room {number:02}</span><time datetime="{date}">{date.replace('-', '.')}</time></h2>
-  <img class="poster" src="assets/posters/{number}.webp" alt="茶水间 {number} 活动海报">
+  <button class="zoom" aria-haspopup="dialog" aria-label="放大茶水间 {number} 海报 / Enlarge Room {number:02} poster">
+    <img class="poster" src="assets/posters/{number}.webp" alt="茶水间 {number} 活动海报">
+  </button>
   <p class="venue">{venue}</p>
   <table aria-labelledby="title-{number}"><tbody>{''.join(rows)}</tbody></table>
 </article>"""
@@ -69,6 +71,11 @@ Path("index.html").write_text(f"""<!doctype html>
 <main>{''.join(map(room, order))}
 </main>
 <footer><a href="https://rect.repair/">© [[rect*]]repair 2026</a></footer>
+<dialog id="viewer" aria-label="活动海报 / Event poster">
+  <button autofocus aria-label="关闭 / Close">×</button>
+  <img alt="">
+</dialog>
+<script src="assets/poster.js"></script>
 </body>
 </html>
 """, encoding="utf-8")

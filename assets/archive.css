@@ -47,12 +47,53 @@ time {
   font-weight: 500;
   font-variant-numeric: tabular-nums;
 }
+.zoom {
+  display: block;
+  margin: 4px auto;
+  padding: 0;
+  background: none;
+  border: 0;
+  cursor: zoom-in;
+}
 .poster {
   display: block;
   width: auto;
   height: clamp(168px, 15vw - 8px, 232px);
-  margin: 4px auto;
   border: var(--rule);
+}
+#viewer {
+  padding: 0;
+  border: 0;
+  max-width: none;
+  max-height: none;
+  overflow: visible;
+}
+#viewer::backdrop { background: transparent }
+#viewer img {
+  display: block;
+  max-width: calc(100vw - 112px);
+  max-height: calc(100dvh - 32px);
+  border: var(--rule);
+}
+#viewer button {
+  position: absolute;
+  top: 0;
+  left: 100%;
+  width: 44px;
+  height: 44px;
+  border: var(--rule);
+  background: white;
+  color: #111;
+  font: 28px/1 Arial, sans-serif;
+  cursor: pointer;
+}
+#viewer button:hover { color: #c62416 }
+@media (orientation: portrait) {
+  #viewer img {
+    max-width: calc(100vw - 16px);
+    max-height: calc(100dvh - 112px);
+  }
+  #viewer button { inset: auto 0 100% auto }
 }
 .venue { border-top: var(--rule); padding: var(--cell); font-weight: bold; font-size: 1.08em }
 table { width: 100%; table-layout: fixed; border-spacing: 0; text-align: left }
